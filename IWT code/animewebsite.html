@@ -1,0 +1,621 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anime World | Discover Anime</title>
+
+<style>
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #0c0818;
+    color: white;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+/* NAVIGATION BAR */
+
+header {
+    width: 100%;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(15, 10, 30, 0.95);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #30204c;
+    backdrop-filter: blur(12px);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #c77dff;
+    letter-spacing: 2px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    margin-left: 25px;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #d58cff;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 130px 10% 70px;
+    background:
+    linear-gradient(rgba(12,8,24,0.65), rgba(12,8,24,0.95)),
+    url("https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=1600&q=85");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    max-width: 850px;
+    animation: fadeIn 1.5s ease;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 75px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+    text-shadow: 0 0 25px #a855f7;
+}
+
+.hero h1 span {
+    color: #d58cff;
+}
+
+.hero p {
+    font-size: 19px;
+    color: #e0d5ee;
+    margin-bottom: 35px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 32px;
+    background: linear-gradient(90deg, #9333ea, #d946ef);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px rgba(168,85,247,0.3);
+}
+
+.btn:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 10px 30px #9333ea;
+}
+
+/* COMMON SECTION STYLING */
+
+section {
+    padding: 90px 9%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 15px;
+    color: #d58cff;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #b8a9cc;
+    margin-bottom: 50px;
+}
+
+/* INTRODUCTION */
+
+.about {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.about-image {
+    flex: 1 1 350px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 2px solid #9333ea;
+    box-shadow: 0 10px 35px rgba(147,51,234,0.3);
+}
+
+.about-text {
+    flex: 1 1 350px;
+}
+
+.about-text h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    color: #c9bdd9;
+    margin-bottom: 15px;
+}
+
+/* ANIME CARDS */
+
+.anime-section {
+    background: linear-gradient(180deg, #130d24, #0c0818);
+}
+
+.anime-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.anime-card {
+    background: #1b1230;
+    border: 1px solid #392454;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: 0.4s ease;
+}
+
+.anime-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 35px rgba(168,85,247,0.3);
+    border-color: #c77dff;
+}
+
+.anime-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.anime-card:hover img {
+    transform: scale(1.08);
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card-content h3 {
+    color: #d58cff;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    color: #c5b9d3;
+    font-size: 14px;
+}
+
+/* GENRES */
+
+.genres-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.genre {
+    background: linear-gradient(135deg, #291744, #171027);
+    padding: 30px 15px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid #51316e;
+    transition: 0.3s;
+}
+
+.genre:hover {
+    background: linear-gradient(135deg, #7135a5, #32164d);
+    transform: scale(1.06);
+}
+
+.genre h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+    color: #e4b4ff;
+}
+
+.genre p {
+    font-size: 13px;
+    color: #d4c6e3;
+}
+
+/* WHY ANIME */
+
+.why {
+    background: #160e27;
+    text-align: center;
+}
+
+.why-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.why-box {
+    flex: 1 1 220px;
+    max-width: 280px;
+    padding: 30px 20px;
+    border-radius: 15px;
+    background: #241536;
+    border-bottom: 4px solid #a855f7;
+    transition: 0.3s;
+}
+
+.why-box:hover {
+    transform: translateY(-8px);
+    background: #35204d;
+}
+
+.why-box h3 {
+    color: #d58cff;
+    margin-bottom: 12px;
+}
+
+.why-box p {
+    color: #c9bdd9;
+    font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    background: #090612;
+    border-top: 1px solid #30204c;
+}
+
+footer h2 {
+    color: #d58cff;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #a99bb9;
+    font-size: 14px;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .anime-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .genres-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        padding: 15px 4%;
+    }
+
+    nav a {
+        margin-left: 12px;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 12px;
+    }
+
+    .anime-container {
+        grid-template-columns: 1fr;
+    }
+
+    .genres-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    section {
+        padding: 65px 6%;
+    }
+
+    .about-text h2 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+    <div class="logo">ANIME WORLD ✦</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#anime">Anime</a>
+        <a href="#genres">Genres</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+
+<div class="hero" id="home">
+    <div class="hero-content">
+        <h1>WELCOME TO <span>ANIME WORLD</span></h1>
+
+        <p>
+            Enter a universe of imagination, emotions,
+            adventures and unforgettable stories.
+            Discover the magical world of Japanese animation.
+        </p>
+
+        <a href="#about" class="btn">EXPLORE ANIME</a>
+    </div>
+</div>
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+    <h2 class="section-title">What is Anime?</h2>
+    <p class="section-subtitle">
+        Discover the art, culture and creativity behind anime.
+    </p>
+
+    <div class="about">
+        <div class="about-image">
+            <img
+            src="https://images.unsplash.com/photo-1601850494422-3cf14624b0b7?auto=format&fit=crop&w=900&q=85"
+            alt="Anime inspired illustration">
+        </div>
+
+        <div class="about-text">
+            <h2>A World Beyond Imagination</h2>
+
+            <p>
+                Anime is a style of animation that originated in Japan.
+                It is known for its unique artwork, expressive
+                characters and creative storytelling.
+            </p>
+
+            <p>
+                Anime includes many different genres, from action
+                and fantasy to romance, comedy and science fiction.
+                It appeals to audiences of different ages and
+                backgrounds around the world.
+            </p>
+
+            <p>
+                More than just animation, anime is a creative
+                form of storytelling that explores friendship,
+                courage, dreams and emotions.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- POPULAR ANIME -->
+
+<section class="anime-section" id="anime">
+
+    <h2 class="section-title">Popular Anime</h2>
+
+    <p class="section-subtitle">
+        Explore some well-known anime series.
+    </p>
+
+    <div class="anime-container">
+
+        <div class="anime-card">
+            <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=700&q=85"
+            alt="Anime inspired artwork">
+
+            <div class="card-content">
+                <h3>Naruto</h3>
+                <p>
+                    A story about determination, friendship
+                    and a young ninja who dreams of becoming
+                    the strongest leader of his village.
+                </p>
+            </div>
+        </div>
+
+        <div class="anime-card">
+            <img src="https://images.unsplash.com/photo-1579546929518-9e396f3cc809?auto=format&fit=crop&w=700&q=85"
+            alt="Colorful fantasy artwork">
+
+            <div class="card-content">
+                <h3>One Piece</h3>
+                <p>
+                    Follow an adventurous crew on an exciting
+                    journey across the seas in search of
+                    the legendary treasure.
+                </p>
+            </div>
+        </div>
+
+        <div class="anime-card">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=85"
+            alt="Fantasy landscape">
+
+            <div class="card-content">
+                <h3>Demon Slayer</h3>
+                <p>
+                    A fantasy adventure about courage,
+                    family and a young hero's journey
+                    through a dangerous world.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- GENRES -->
+
+<section id="genres">
+
+    <h2 class="section-title">Explore Anime Genres</h2>
+
+    <p class="section-subtitle">
+        There is an anime for every kind of viewer.
+    </p>
+
+    <div class="genres-container">
+
+        <div class="genre">
+            <h3>⚔ Action</h3>
+            <p>Exciting battles and adventures.</p>
+        </div>
+
+        <div class="genre">
+            <h3>✨ Fantasy</h3>
+            <p>Magic and imaginary worlds.</p>
+        </div>
+
+        
+
+        <div class="genre">
+            <h3>😂 Comedy</h3>
+            <p>Humour and entertaining moments.</p>
+        </div>
+
+        <div class="genre">
+            <h3>🚀 Sci-Fi</h3>
+            <p>Technology and futuristic worlds.</p>
+        </div>
+
+        <div class="genre">
+            <h3>👻 Horror</h3>
+            <p>Mystery and supernatural stories.</p>
+        </div>
+
+        <div class="genre">
+            <h3>🏫 Slice of Life</h3>
+            <p>Everyday experiences and emotions.</p>
+        </div>
+
+        <div class="genre">
+            <h3>🏆 Sports</h3>
+            <p>Competition and teamwork.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- WHY ANIME -->
+
+<section class="why">
+
+    <h2 class="section-title">Why Do People Love Anime?</h2>
+
+    <p class="section-subtitle">
+        Anime offers more than just entertainment.
+    </p>
+
+    <div class="why-container">
+
+        <div class="why-box">
+            <h3>🎨 Unique Art</h3>
+            <p>
+                Beautiful animation, creative character
+                designs and stunning backgrounds.
+            </p>
+        </div>
+
+        <div class="why-box">
+            <h3>📖 Amazing Stories</h3>
+            <p>
+                Engaging plots that explore different
+                worlds, cultures and experiences.
+            </p>
+        </div>
+
+        <div class="why-box">
+            <h3>💫 Emotions</h3>
+            <p>
+                Stories that inspire people through
+                friendship, hope and determination.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <h2>ANIME WORLD ✦</h2>
+
+    <p>
+        Discover. Explore. Imagine.
+    </p>
+
+    <p>
+        © 2026 Anime World | Introduction to Anime
+    </p>
+</footer>
+
+</body>
+</html>

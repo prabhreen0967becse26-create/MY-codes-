@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pink flower</title>
+
+    <style>
+        body {
+            height: 100vh;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            background-color:#df7b7b
+        }
+
+        .flower {
+            position: relative;
+            width: 180px;
+            height: 180px;
+            animation: rotate 6s linear infinite;
+        }
+
+        .petal {
+            position: absolute;
+            width: 85px;
+            height: 85px;
+            background: #7a2241;
+            border-radius: 50%;
+        
+        }
+
+        .p1 {
+            top: 0;
+            left: 50px;
+        }
+
+        .p2 {
+            top: 50px;
+            right: 0;
+        }
+
+        .p3 {
+            bottom: 0;
+            left: 50px;
+        }
+
+        .p4 {
+            top: 50px;
+            left: 0;
+        }
+
+        .center {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            background: #ffeb3b;
+            border-radius: 50%;
+            top: 60px;
+            left: 60px;
+            z-index: 2;
+        }
+          @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+         
+    </style>
+</head>
+
+<body>
+
+    <div class="flower">
+        <div class="petal p1"></div>
+        <div class="petal p2"></div>
+        <div class="petal p3"></div>
+        <div class="petal p4"></div>
+        <div class="center"></div>
+    </div>
+
+</body>
+</html>

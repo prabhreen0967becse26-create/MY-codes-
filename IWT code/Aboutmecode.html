@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Name - CSE Student and Learner</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background-color: lightyellow;
+  color: #222222;
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+h1, h2, h3 {
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  margin: 0 0 10px 0;
+}
+h1 { font-size: 8vw; letter-spacing: 2px; word-spacing: 6px; text-shadow: 3px 3px 0 gold; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.3rem; }
+a { text-decoration: none; }
+
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  background-color: slateblue;
+  border-bottom: 4px solid black;
+  padding: 10px 20px;
+}
+.logo { color: white; font-size: 1.4rem; font-weight: bold; }
+nav { display: flex; flex-wrap: wrap; }
+nav a, .btn {
+  display: inline-block;
+  background-color: white;
+  color: black;
+  border: 3px solid black;
+  border-radius: 20px;
+  padding: 5px 14px;
+  margin: 4px;
+  font-weight: bold;
+}
+nav a:hover, .btn:hover { background-color: gold; }
+
+
+.hero {
+  background-image: linear-gradient(to bottom right, lightpink, lightblue);
+  border-bottom: 4px solid black;
+}
+.hero-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 20px;
+}
+.hero-text { flex: 1 1 300px; margin: 10px; }
+.hero-text p { font-size: 1.1rem; }
+.badge {
+  display: inline-block;
+  background-color: lightgreen;
+  border: 3px solid black;
+  border-radius: 10px;
+  padding: 4px 12px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+.avatar-wrap { position: relative; margin: 20px 30px; }
+.avatar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 220px;
+  height: 220px;
+  border: 5px solid black;
+  border-radius: 50%;
+  background-image: radial-gradient(circle, gold, tomato);
+  color: white;
+  font-size: 4rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 0 black;
+}
+.sticker {
+  position: absolute;
+  top: 10px;
+  right: -30px;
+  z-index: 2;
+  background-color: yellow;
+  border: 3px solid black;
+  border-radius: 10px;
+  padding: 4px 10px;
+  font-weight:bold;
+}
+
+
+section { max-width: 1000px; margin: auto; padding: 30px 20px; }
+
+
+.cards { display: flex; flex-wrap: wrap; justify-content: space-between; }
+.card { flex: 1 1 250px; margin: 10px; padding: 20px; }
+.card p { margin: 0; }
+.card1 { background-color: lightpink; border: 4px dashed black; border-radius: 20px ;}
+.card2 { background-color: lightgreen; border: 4px dashed black; border-radius: 10px 30px; }
+.card3 { background-color: lightblue; border: 4px dotted black; border-radius: 30px; }
+
+
+.chip {
+  display: inline-block;
+  border: 3px solid black;
+  border-radius: 20px;
+  padding: 6px 16px;
+  margin: 5px;
+  font-weight: bold;
+}
+.chip:hover { opacity: 0.5; }
+.c1 { background-color: tomato; }
+.c2 { background-color: orange; }
+.c3 { background-color: mediumseagreen; }
+.c4 { background-color: violet; }
+.c5 { background-color: lightblue; }
+.pie-row { display: flex; flex-wrap: wrap; align-items: center; margin-top: 20px; }
+.pie {
+  width: 200px;
+  height: 200px;
+  margin: 10px 30px 10px 10px;
+  border: 4px solid black;
+  border-radius: 50%;
+  background-image:conic-gradient(tomato 0deg 120deg, orange 120deg 200deg, dodgerblue 200deg 280deg, mediumseagreen 280deg 360deg);
+}
+.legend { flex: 250px; margin: 10px; }
+.dot { display: inline-block; width: 16px; height: 16px; border: 2px solid black; margin-right: 8px; }
+
+.steps { display: flex; flex-direction: column; }
+.step {
+  display: flex;
+  align-items: center;
+  margin: 8px 0;
+  padding: 12px;
+  background-color: white;
+  border: 3px solid black;
+  border-radius: 15px;
+}
+.num {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  margin-right: 15px;
+  border: 3px solid black;
+  border-radius: 50%;
+  background-color: slateblue;
+  color: white;
+  font-weight: bold;
+}
+
+
+.contact { text-align: center; }
+.stripe {
+  height: 20px;
+  background-image: repeating-linear-gradient(45deg, tomato 0px, tomato 10px, yellow 10px, yellow 20px);
+}
+footer { text-align: center; padding: 15px; background-color: black; color: white; }
+
+
+@media only screen and (min-width: 1000px) {
+  h1 { font-size: 80px; }
+}
+@media only screen and (max-width: 800px) {
+  header { justify-content: center; }
+  .hero-inner { flex-direction: column; text-align: center; }
+  .avatar-wrap { order: -1; }
+  .pie-row { justify-content: center; }
+}
+@media only screen and (max-width: 600px) {
+  body { font-size: 0.9rem; }
+  h2 { font-size: 1.5rem; }
+  .sticker { display: none; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#top">My Name</a>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <span class="badge">1st semester - B.Tech CSE</span>
+      <h1>Hi, I’m Prabhreen Kaur!</h1>
+      <p>I’m a first-semester Computer Science and Engineering student. I don’t have a job title yet, because right now my job is to learn, build small things and have fun doing it.</p>
+      <a class="btn" href="#skills">See what I’m learning</a>
+      <a class="btn" href="#contact">Say hello</a>
+    </div>
+    <div class="avatar-wrap">
+      <div class="avatar">PK</div>
+      <div class="sticker">Learner</div>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <h2>About me</h2>
+  <div class="cards">
+    <div class="card card1">
+      <h3>Who I am</h3>
+      <p>A curious CSE student who just started college and is exploring which part of computing I like the most.</p>
+    </div>
+    <div class="card card2">
+      <h3>What I study</h3>
+      <p>Programming basics and web technologies. HTML and CSS are the first tools in my toolbox.</p>
+    </div>
+    <div class="card card3">
+      <h3>How I learn</h3>
+      <p>By practising. Each new topic, like flexbox or media queries, goes straight into a small web page.</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills I’m building</h2>
+  <div>
+    <span class="chip c1">HTML</span>
+    <span class="chip c2">CSS</span>
+    <span class="chip c3">Flexbox</span>
+    <span class="chip c4">Media queries</span>
+    <span class="chip c5">Responsive design</span>
+  </div>
+  <div class="pie-row">
+    <div class="pie"></div>
+    <div class="legend">
+      <h3>My study week (sample)</h3>
+      <p><span class="dot" style="background-color:tomato;"></span>Coding practice - 33%</p>
+      <p><span class="dot" style="background-color:orange;"></span>Web (HTML and CSS) - 22%</p>
+      <p><span class="dot" style="background-color:dodgerblue;"></span>Maths - 22%</p>
+      <p><span class="dot" style="background-color:mediumseagreen;"></span>Other subjects - 22%</p>
+    </div>
+  </div>
+</section>
+
+<section id="roadmap">
+  <h2>My roadmap</h2>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><div><strong>Learn the basics well</strong><br>Finish this semester with solid programming and web fundamentals.</div></div>
+    <div class="step"><div class="num">2</div><div><strong>Add JavaScript</strong><br>Make pages that react to clicks and forms.</div></div>
+    <div class="step"><div class="num">3</div><div><strong>Build real projects</strong><br>A portfolio, a to-do app and a small game.</div></div>
+    <div class="step"><div class="num">4</div><div><strong>Find my direction</strong><br>Try web, software and data work, then choose what fits.</div></div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Let’s connect</h2>
+  <p>Always happy to chat with fellow learners and mentors.</p>
+  <a class="btn" href="mailto:yourname@example.com">Email me</a>
+  <a class="btn" href="#top">Back to top</a>
+</section>
+
+<div class="stripe"></div>
+
+
+</body>
+</html>

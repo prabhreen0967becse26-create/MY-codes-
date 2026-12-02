@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        .content{
+            background-color: rgb(23, 79, 209);
+            height: 300px;
+            width:300px;
+            /* border-radius:50%; */
+            border:5px solid rgb(60, 27, 27);
+            animation-name: anime , anime2;
+            animation-duration:7s;
+            position: relative;
+            animation-delay: 2s;
+            animation-timing-function: ease-in-out;
+            /* animation-iteration-count: infinite; */
+           
+            /* animation-direction: alternate-reverse; */
+
+            /* animation: anime 5s ease-in-out 2s ; */
+            animation-fill-mode:forwards;
+
+        }
+        @keyframes anime2{
+            from{
+                transform: rotate(45deg);
+            }
+            to{
+                transform:rotate(360deg);
+            }
+        }
+
+        @keyframes anime{
+                 /* 0%{
+                transform:translate(0px, 0px);
+                background-color:blue;
+            }
+
+            25%{
+                transform:translate(400px, 0px);
+                background-color:yellow;
+            }
+            50%{
+                transform:translate(400px, 400px);
+                background-color:brown;
+            }
+            75%{
+                transform:translate(0px, 400px);
+                background-color:red;
+            }
+            100%{
+                transform:translate(0px, 0px);
+                background-color:blue;
+            } */
+
+            /* 0%{500px
+                background-color: antiquewhite;
+                transform: rotate(45deg);
+            }
+            20%{
+                background-color: aqua;
+            }
+            40%{
+                background-color: blue;
+            }
+            80%{
+                background-color: cadetblue;
+            }
+            90%{
+                background-color: chocolate;
+            } */
+
+
+            from{
+                background-color:indianred;
+                left:0px;
+            }
+            to{
+                background-color:yellow;
+                left:500px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="content">box</div>
+</body>
+</html>
