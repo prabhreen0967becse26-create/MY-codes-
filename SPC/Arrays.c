@@ -17,7 +17,6 @@
 //     return 0;
 // }
 
-
 // #include<stdio.h>
 // int main(){
 //     int score[5]={22,44,55,66,77};
@@ -78,11 +77,11 @@
 //     scanf("%d",&q);
 //     scanf("%d",&updated);
 //     s[q - 1] = updated;
-    
+
 //     for(i=0;i<n;i++){
 //         printf("%d\n",s[i]);
 //     }
-    
+
 //     return 0;
 // }
 
@@ -91,7 +90,7 @@
 //     int i , n, pos;
 //    scanf("%d",&n);
 //     int s[n];
-   
+
 //     for(i=0 ; i<n ; i++){
 //         scanf("%d",&s[i]);
 //     }
@@ -138,12 +137,12 @@
 //   scanf("%d",&new);
 //    // add position
 //    scanf("%d",&pos);
-   
+
 //        // element shifting to right
 //     for(i=n;i>=pos;i--){
 //         s[i]=s[i-1];
 //     }
-//     // insert new jersey no 
+//     // insert new jersey no
 //     s[pos-1]=new;
 //     // display the updated array
 //     for(i=0;i<=n;i++){
@@ -186,7 +185,7 @@
 //     for(i=0 ; i<n ; i++){
 //         for(j=i+1 ; j<n ; j++){ //cheack every element afte the i loop //using j=i+1 because array start from 0
 //             if(s[i]>s[j]){ //compare if the element is larger
-//                 high=s[i]; //puts the value 
+//                 high=s[i]; //puts the value
 //                 s[i]=s[j]; //copies the value and puts the smaller in i
 //                 s[j]=high;  //places the larger value in j
 //             }
@@ -208,11 +207,11 @@
 //         scanf("%d",&s[i]);
 //     }
 //     for(i=0 ; i<n ; i++){
-//         for(j=i+1 ; j<n ; j++){ 
-//             if(s[i]<s[j]){ 
-//                 high=s[i];  
-//                 s[i]=s[j]; 
-//                 s[j]=high; 
+//         for(j=i+1 ; j<n ; j++){
+//             if(s[i]<s[j]){
+//                 high=s[i];
+//                 s[i]=s[j];
+//                 s[j]=high;
 //             }
 //         }
 //     }
@@ -246,7 +245,6 @@
 //    return 0;
 // }
 
-
 // 2D array
 
 // #include<stdio.h>
@@ -265,8 +263,6 @@
 //     }
 //     return 0;
 // } print in matrices form
-
-
 
 // #include<stdio.h>
 // int main(){
@@ -374,7 +370,7 @@
 //     int r1 , c1 , i , j , topper=0;
 //     scanf("%d %d" , &r1 , &c1);
 //     int arr[r1][c1];
-    
+
 //     for(i=0;i<r1;i++){
 //         for(j=0;j<c1;j++){
 //             scanf("%d",&arr[i][j]);
@@ -417,11 +413,11 @@
 //      }
 //      for(i=0 ; i<r ; i++){
 //         for(j=0 ; j<c ; j++){
-           
+
 //             if(arr[i][j]==1){
 //                 booked++;
 //             }else{
-                
+
 //                 available++;
 //             }
 //         }
@@ -430,12 +426,12 @@
 //      printf("Available seats=%d\n",available);
 //      int r1 , c1;
 //      scanf("%d %d",&r1 , &c1);
-     
+
 //         if(arr[r1-1][c1-1]==0){
 //             arr[r1-1][c1-1]=1;
 //         }
 //         printf("Seats booked succesfully\n");
-     
+
 //      for(i=0 ; i<r ; i++){
 //         for(j=0 ; j<c ; j++){
 //             printf("%d ",arr[i][j]);
@@ -617,3 +613,313 @@
 //     return 0;
 // }
 
+// #include<stdio.h>
+// int main(){
+//     int i , n ;
+//     scanf("%d", &n);
+//     int arr[n];
+//     for(i=0 ; i<n ; i++){
+//         scanf("%d",&arr[i]);
+//     }
+//     for(i=n-1 ; i>=0 ; i--){
+//         printf("%d ", arr[i]);
+//     }
+//     return 0;
+// }reverse the no.s
+
+// #include<stdio.h>
+// int main(){
+//     int i, n , key , found=0;
+//     scanf("%d",&n);
+//     int arr[n];
+//     for(i=0 ; i<n ; i++){
+//         scanf("%d",&arr[i]);
+
+//     }
+//     scanf("%d",&key); //scanf of the no. we need to find
+//     for(i=0 ; i<n ; i++){
+//     if(arr[i]==key){
+//         found=1;
+//         break;
+//     }
+//     }
+//     if(found==1){
+//         printf("Found");
+//     }else {
+//         printf("Not found");
+//     }
+//     return 0;
+// }
+// #include<stdio.h>
+// int main(){
+//     int i , n , pos=0 , neg=0 , count=0;
+//     scanf("%d",&n);
+//     int arr[n];
+//     for(i=0 ; i<n ; i++){
+//         scanf("%d", &arr[i]);
+//         if(arr[i]>0){
+//             pos++;
+//         }else if(arr[i]<0){
+//             neg++;
+//         }else{
+//             count++;
+//         }
+//     }
+//     printf("Positive= %d\n",pos);
+//     printf("Negative= %d\n",neg);
+//     printf("Zero= %d\n",count);
+//     return 0;
+// }
+// #include<stdio.h>
+// int main(){
+//     int i , n , avg , sum=0;
+//     scanf("%d", &n);
+//     int arr[n];
+//     for(i=0 ; i<n ; i++){
+//         scanf("%d", &arr[i]);
+//         sum=sum+arr[i];
+//     }
+//     avg=sum/n;
+//     printf("%d",avg);
+//     return 0;
+// }
+// #include<stdio.h>
+// int main(){
+//     int i , n;
+//     scanf("%d",&n);
+//     int arr[n];
+//     for(i=0 ; i<n ; i++){
+//         scanf("%d",&arr[i]);
+//     }
+//     int max1=arr[0];
+//     int max2=arr[0];
+//     for(i=0 ; i<n ; i++){
+//         if(arr[i]>max1){
+// max2=max1;
+// max1=arr[i];
+//         } else if(arr[i]>max2 && max1 != arr[i]){
+//             max2=arr[i];
+//         }
+// }
+// printf("%d",max2);
+// return 0;
+// }
+// #include<stdio.h>
+// int main(){
+//     int i , n , temp;
+//     scanf("%d",&n);
+//     int arr[n];
+// for(i=0 ; i<n ; i++){
+//     scanf("%d",&arr[i]);
+// }
+// for(i=0 ; i<n/2 ; i++){
+//     temp=arr[i];
+//     arr[i]=arr[n-i-1];
+//     arr[n-1-i]=temp;
+// }
+// for(i=0 ; i<n ; i++){
+//     printf("%d",arr[i]);
+// }
+// return 0;
+// }
+// #include<stdio.h>
+// int main(){
+//     int i, n , count=0;
+//     scanf("%d",&n);
+//     int arr[n];
+//     for(i=0 ; i<n ; i++){
+//         scanf("%d",&arr[i]);
+//     }
+//     int num;
+//     scanf("%d",&num);
+//     for(i=0 ; i<n ; i++){
+//         if(arr[i]==num){
+//             count++;
+//         }
+//     }
+//     printf("%d",count);
+//     return 0;
+// }
+// #include<stdio.h>
+// int main(){
+//     int i , n , even=0 , odd=0;
+//     scanf("%d",&n);
+//     int arr[n];
+//     for(i=0 ; i<n ; i++){
+//         scanf("%d",&arr[i]);
+//     }
+//     for(i=0 ; i<n ; i++){
+//         if(arr[i] %2==0){
+//             even=even+arr[i];
+//         }else if(arr[i]%2 !=0){
+//             odd=odd+arr[i];
+//         }
+//     }
+//     printf("Even sum= %d\n",even);
+//     printf("Odd sum= %d\n",odd);
+//     return 0;
+// }
+// #include<stdio.h>
+// int main(){
+//     int i , n ;
+//     scanf("%d",&n);
+//     int arr[n];
+//     for(i=0 ; i<n ; i++){
+//         scanf("%d",&arr[i]);
+//     }
+//     int small1=arr[0];
+//     int small2=9999999;
+//     for(i=0 ; i<n ; i++){
+//         if(arr[i]<small1){
+//             small2=small1;
+//             small1=arr[i];
+//         }else if(arr[i]<small2){
+//             small2=arr[i];
+//         }
+//     }
+//     printf("%d",small2);
+//     return 0;
+// }
+// #include<stdio.h>
+// int main(){
+//     int i , n;
+//     scanf("%d",&n);
+//     int arr[n];
+//     for(i=0 ; i<n ; i++){
+//         scanf("%d",&arr[i]);
+//     }
+//     int max1=arr[0];
+//     int max2=-999999;
+//     for(i=0 ; i<n ; i++){
+//         if(arr[i]>max1){
+//             max2=max1;
+//             max1=arr[i];
+//         }else if(arr[i]>max2 && arr[i] != max1){
+//             max2=arr[i];
+//         }
+//     }
+//     printf("%d",max2);
+//     return 0;
+// }
+// #include<stdio.h>
+// int main(){
+//     int i , n , j;
+//     scanf("%d",&n);
+//     int arr[n];
+//     for(i=0 ; i<n ; i++){
+//         scanf("%d",&arr[i]);
+//     }
+//     for(i=0 ; i<n ; i++){
+//         for(j=i+1 ; j<n ; j++){
+//             if(arr[i] == arr[j]){
+//                 printf("%d ",arr[i]);
+//             }
+//         }
+//     }
+//     return 0;
+// }
+// #include <stdio.h>
+// int main()
+// {
+//     int i, n, j, k;
+//     scanf("%d", &n);
+//     int arr[n];
+//     for (i = 0; i < n; i++)
+//     {
+//         scanf("%d", &arr[i]);
+//     }
+//     for (i = 0; i < n; i++)
+//     {
+//         for (j = i + 1; j < n; j++)
+//         {
+//             if (arr[i] == arr[j])
+//             {
+//                 for (k = j; k < n - 1; k++)
+//                 {
+//                     arr[k] = arr[k + 1];
+//                 }
+//                 n--;
+//                 j--;
+//             }
+//         }
+//     }
+//     for(i=0 ; i<n ; i++){
+//     printf("%d ",arr[i]);
+//     }
+//     return 0;
+//     }
+// #include<stdio.h>
+// int main(){
+//     int i , n;
+//     scanf("%d",&n);
+//     int arr[n];
+//     for(i=0 ; i<n ; i++){
+//     scanf("%d",&arr[i]);
+//     }
+//     int temp=arr[0];
+//     for(i=0 ; i<n-1 ; i++){
+//         arr[i]=arr[i+1];
+//     }
+//     arr[n-1]=temp;
+//     for(i=0 ; i<n ; i++){
+//         printf("%d ",arr[i]);
+//     }
+//     return 0;
+// }
+// #include <stdio.h>
+// int main()
+// {
+//     int i, n;
+//     scanf("%d", &n);
+//     int arr[n];
+//     for (i = 0; i < n; i++)
+//     {
+//         scanf("%d", &arr[i]);
+//     }
+//     int m, j;
+//     scanf("%d", &m);
+//     int s[m];
+//     for (j = 0; j < m; j++)
+//     {
+//         scanf("%d", &s[j]);
+//     }
+//     int result[n + m];
+//     int k = 0;
+//     for (i = 0; i < n; i++)
+//     {
+//         result[k] = arr[i];
+//         k++;
+//     }
+//     for (j = 0; j < n; j++)
+//     {
+//         result[k] = arr[j];
+//         k++;
+//     }
+//     for (int k = 0; k < n + m; k++)
+//     {
+//         printf("%d ", result[k]);
+//     }
+//     return 0;
+// }
+
+// #include<stdio.h>
+// int main(){
+//     int i , n , found=0;
+//     scanf("%d",&n);
+//     int arr[n];
+//     for(i=0 ; i<n ; i++){
+//         scanf("%d",&arr[i]);
+//     }
+// int find;
+//     scanf("%d", &find);
+//     for(i=0 ; i<n ; i++){
+//         if(arr[i] == find){
+//                         printf("%d",i);
+//                         found=1;
+//                         break;
+//         }else{
+//             printf("Not found");
+//         }
+//     }
+//     return 0;
+// }

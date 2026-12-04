@@ -65,3 +65,62 @@
 //     printf("Gross : %.2f\n" , Gross);
 //     return 0;
 // }
+
+// #include <stdio.h>
+// struct student
+// {
+//     int roll;
+//     char name[50];
+//     int marks[5];
+// };
+// int main()
+// {
+//     int n, i, j, percentage , high=0;
+
+//     scanf("%d", &n);
+//     struct student s[n];
+//     int arr[n];
+//     int peak=0;
+
+//     for (i = 0; i < n; i++)
+//     {
+//         int sum = 0;
+//         int count = 0;
+//         int flag = 0;
+
+//         scanf("%d %s", &s[i].roll, s[i].name);
+
+//         for (j = 0 ; j < 5; j++)
+//         {
+//             scanf("%d", &s[i].marks[j]);
+//             sum = sum + s[i].marks[j];
+//             if(sum > peak){
+//                 peak=sum;
+//                 high =i;
+//             }
+        
+//             if (s[i].marks[j] < 40)
+//             {
+//                 flag=1;
+//                 count++;
+//             }
+//         }
+//         arr[i]=sum;
+//         percentage = sum / 5;
+//         printf(" %d %s", s[i].roll, s[i].name);
+
+//         for(j=0 ; j<5 ; j++){
+//             printf("%d ",s[i].marks[j]);
+//         }
+//         printf("%d\n", sum);
+//         printf("%d\n", percentage);
+
+//         if(flag == 1){
+//             printf("%d %s %d",s[i].roll , s[i].name , s[i].marks[j]);
+//         }
+//     }
+//     printf("Topper: %d %s %d\n", s[high].roll, s[high].name, peak);
+//     return 0;
+// }
+
+

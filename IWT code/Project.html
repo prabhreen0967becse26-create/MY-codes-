@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Explorer | Explore India</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background: #fffaf3;
+    font-family: Arial, sans-serif;
+    color: #293b3b;
+}
+.navbar {
+    background: #168b83;
+}
+.navbar-brand, .nav-link {
+    color: white !important;
+}
+.nav-link:hover {
+    color: #ffe0a3 !important;
+}
+section {
+    padding: 75px 0;
+    scroll-margin-top: 65px;
+}
+.hero {
+    min-height: 570px;
+    background: linear-gradient(#102c2b88,#102c2b88),
+    url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1600') center/cover;
+    display: flex;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+.hero h1 {
+    font-size: 55px;
+    font-weight: bold;
+}
+.section-title {
+    color: #168b83;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.section-subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 40px;
+}
+.btn-travel {
+    background: #e98770;
+    color: white;
+    border: none;
+}
+.btn-travel:hover {
+    background: #d56f59;
+    color: white;
+}
+.btn-green {
+    background: #168b83;
+    color: white;
+}
+.btn-green:hover {
+    background: #116c66;
+    color: white;
+}
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px #00000012;
+    height: 100%;
+}
+.card img {
+    height: 230px;
+    object-fit: cover;
+}
+.destination-image {
+    height: 360px !important;
+}
+.login-area {
+    background: linear-gradient(135deg,#dff2ed,#fff0e8);
+}
+.login-box {
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    max-width: 420px;
+    margin: auto;
+    box-shadow: 0 8px 30px #0002;
+}
+.feature-box {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #0001;
+    height: 100%;
+}
+footer {
+    background: #263d3c;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+
+<nav class="navbar navbar-expand-lg sticky-top">
+<div class="container">
+<a class="navbar-brand fw-bold fs-4" href="#home">Travel Explorer</a>
+
+<div class="navbar-nav ms-auto flex-row flex-wrap">
+<a class="nav-link px-2" href="#home">Home</a>
+<a class="nav-link px-2" href="#destinations">Destinations</a>
+<a class="nav-link px-2" href="#routes">Routes</a>
+<a class="nav-link px-2" href="#booking">Plan & Book</a>
+<a class="nav-link px-2" href="#about">About</a>
+<a class="nav-link px-2" href="#login">Login</a>
+</div>
+</div>
+</nav>
+
+<!-- LOGIN SECTION -->
+
+<section id="login" class="login-area">
+<div class="container">
+<div class="login-box">
+<h2 class="text-center fw-bold" style="color:#168b83">Travel Explorer</h2>
+<p class="text-center text-muted mb-4">Your journey begins here!</p>
+
+<form action="#home">
+<div class="mb-3">
+<label class="form-label">Email Address</label>
+<input type="email" class="form-control" placeholder="Enter your email" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Password</label>
+<input type="password" class="form-control" placeholder="Enter your password" required>
+</div>
+
+<button class="btn btn-green w-100">Login</button>
+</form>
+
+<p class="text-center mt-3">
+New here? <a href="#signup">Create an account</a>
+</p>
+</div>
+</div>
+</section>
+
+<!-- SIGN UP SECTION -->
+
+<section id="signup">
+<div class="container">
+<div class="login-box">
+<h2 class="text-center fw-bold" style="color:#168b83">Create Account</h2>
+<p class="text-center text-muted mb-4">Join Travel Explorer</p>
+
+<form action="#home">
+<div class="mb-3">
+<label class="form-label">Full Name</label>
+<input type="text" class="form-control" placeholder="Enter your name" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Email Address</label>
+<input type="email" class="form-control" placeholder="Enter your email" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Password</label>
+<input type="password" class="form-control" placeholder="Create password" required>
+</div>
+
+<button class="btn btn-green w-100">Create Account</button>
+</form>
+<p class="text-center mt-3">
+Already registered? <a href="#login">Login</a>
+</p>
+</div>
+</div>
+</section>
+
+<!-- HOME SECTION -->
+
+<section id="home" class="hero">
+<div class="container">
+<h1>Explore The World</h1>
+<p class="fs-4 mt-3">Discover beautiful destinations and plan unforgettable journeys.</p>
+<a href="#destinations" class="btn btn-travel btn-lg mt-3">Explore Destinations</a>
+<a href="#booking" class="btn btn-outline-light btn-lg mt-3">Plan Your Trip</a>
+</div>
+</section>
+
+<!-- DESTINATIONS SECTION -->
+
+<section id="destinations">
+<div class="container">
+<h2 class="section-title">Explore Destinations</h2>
+<p class="section-subtitle">Discover some of India's most beautiful places.</p>
+
+<div class="row g-4">
+
+<div class="col-md-6">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=900" alt="Manali mountains">
+<div class="card-body p-4">
+<h3>Manali, Himachal Pradesh</h3>
+<p>Famous for snow-covered mountains, beautiful valleys, adventure activities and peaceful landscapes.</p>
+<p><strong>Must Visit:</strong> Solang Valley, Hadimba Temple, Old Manali and Atal Tunnel.</p>
+<a href="#manali" class="btn btn-travel">Explore Manali</a>
+</div>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=900" alt="Jaipur palace">
+<div class="card-body p-4">
+<h3>Jaipur, Rajasthan</h3>
+<p>Known as the Pink City, Jaipur is famous for its royal palaces, forts and traditional markets.</p>
+<p><strong>Must Visit:</strong> Hawa Mahal, Amber Fort, City Palace and Jantar Mantar.</p>
+<a href="#jaipur" class="btn btn-travel">Explore Jaipur</a>
+</div>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=900" alt="Goa beach">
+<div class="card-body p-4">
+<h3>Goa</h3>
+<p>Famous for beautiful beaches, coastal scenery and Portuguese heritage.</p>
+<p><strong>Must Visit:</strong> Baga Beach, Fort Aguada and Basilica of Bom Jesus.</p>
+<a href="https://www.incredibleindia.gov.in/" target="_blank" class="btn btn-travel">Discover Goa</a>
+</div>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?w=900" alt="Varanasi">
+<div class="card-body p-4">
+<h3>Varanasi, Uttar Pradesh</h3>
+<p>One of India's oldest cities, known for its temples, ghats and cultural heritage.</p>
+<p><strong>Must Visit:</strong> Dashashwamedh Ghat, Assi Ghat and Kashi Vishwanath Temple.</p>
+<a href="https://www.incredibleindia.gov.in/" target="_blank" class="btn btn-travel">Discover Varanasi</a>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- MANALI DETAILS -->
+
+<section id="manali" style="background:#eaf5f1">
+<div class="container">
+<h2 class="section-title">Discover Manali</h2>
+<p class="section-subtitle">A beautiful hill station in Himachal Pradesh.</p>
+
+<img class="img-fluid rounded-4 w-100 destination-image mb-4"
+src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=1400"
+alt="Manali mountains">
+
+<div class="row g-4">
+<div class="col-md-6">
+<div class="feature-box">
+<h4>Solang Valley</h4>
+<p>Known for beautiful mountain views and seasonal adventure activities.</p>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="feature-box">
+<h4>Hadimba Temple</h4>
+<p>A historic wooden temple surrounded by beautiful cedar forests.</p>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="feature-box">
+<h4>Old Manali</h4>
+<p>Popular for cafes, local markets and peaceful mountain surroundings.</p>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="feature-box">
+<h4>Atal Tunnel</h4>
+<p>An important mountain tunnel connecting Manali with the Lahaul region.</p>
+</div>
+</div>
+</div>
+
+<h3 class="section-title mt-5">What Makes Manali Special?</h3>
+<p class="text-center">Manali is famous for Himalayan scenery, apple orchards, traditional Himachali food, handicrafts and adventure tourism.</p>
+
+<div class="text-center mt-4">
+<a href="#booking" class="btn btn-travel btn-lg">Plan Your Manali Trip</a>
+</div>
+</div>
+</section>
+
+<!-- JAIPUR DETAILS -->
+
+<section id="jaipur">
+<div class="container">
+<h2 class="section-title">Discover Jaipur</h2>
+<p class="section-subtitle">Experience the royal heritage of Rajasthan's Pink City.</p>
+
+<img class="img-fluid rounded-4 w-100 destination-image mb-4"
+src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=1400"
+alt="Jaipur Hawa Mahal">
+
+<div class="row g-4">
+<div class="col-md-6">
+<div class="feature-box">
+<h4>Hawa Mahal</h4>
+<p>A famous palace known for its distinctive pink facade and many windows.</p>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="feature-box">
+<h4>Amber Fort</h4>
+<p>A historic hilltop fort famous for its grand courtyards and architecture.</p>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="feature-box">
+<h4>City Palace</h4>
+<p>A royal complex featuring museums, courtyards and traditional architecture.</p>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="feature-box">
+<h4>Jantar Mantar</h4>
+<p>A UNESCO-listed astronomical observatory with historic instruments.</p>
+</div>
+</div>
+</div>
+
+<h3 class="section-title mt-5">What Makes Jaipur Special?</h3>
+<p class="text-center">Jaipur is known for its forts, palaces, traditional jewellery, block printing, blue pottery and Rajasthani cuisine.</p>
+
+<div class="text-center mt-4">
+<a href="#booking" class="btn btn-travel btn-lg">Plan Your Jaipur Trip</a>
+</div>
+</div>
+</section>
+
+<!-- ROUTES SECTION -->
+
+<section id="routes" style="background:#eaf5f1">
+<div class="container">
+<h2 class="section-title">Explore Travel Routes</h2>
+<p class="section-subtitle">Choose the transport option that suits your journey.</p>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card p-4">
+<h3>By Road</h3>
+<p>Travel by bus or car and enjoy beautiful roads, towns and landscapes.</p>
+<p><strong>Best for:</strong> Flexible journeys and nearby destinations.</p>
+<a href="https://www.redbus.in/" target="_blank" class="btn btn-green">Explore Bus Travel</a>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card p-4">
+<h3>By Train</h3>
+<p>Explore railway connections between major cities and tourist destinations.</p>
+<p><strong>Best for:</strong> Long-distance journeys.</p>
+<a href="https://www.irctc.co.in/" target="_blank" class="btn btn-green">Explore Train Travel</a>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card p-4">
+<h3>By Air</h3>
+<p>Find flight connections between major cities and popular destinations.</p>
+<p><strong>Best for:</strong> Faster long-distance travel.</p>
+<a href="https://www.makemytrip.com/" target="_blank" class="btn btn-green">Explore Flights</a>
+</div>
+</div>
+
+</div>
+
+<h3 class="section-title mt-5">Popular Travel Connections</h3>
+
+<div class="table-responsive">
+<table class="table table-bordered table-striped mt-4">
+<thead class="table-success">
+<tr>
+<th>Starting Point</th>
+<th>Destination</th>
+<th>Suggested Transport</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Delhi</td><td>Manali</td><td>Bus / Car</td></tr>
+<tr><td>Chandigarh</td><td>Manali</td><td>Bus / Car</td></tr>
+<tr><td>Delhi</td><td>Jaipur</td><td>Train / Bus / Car</td></tr>
+<tr><td>Delhi</td><td>Goa</td><td>Flight / Train</td></tr>
+</tbody>
+</table>
+</div>
+<p class="small text-muted">These are general route suggestions. Check transport providers for current schedules, journey times and availability.</p>
+</div>
+</section>
+
+<!-- BOOKING SECTION -->
+
+<section id="booking">
+<div class="container">
+<h2 class="section-title">Plan & Book Your Trip</h2>
+<p class="section-subtitle">Continue your booking through trusted travel websites.</p>
+
+<div class="row g-4">
+
+<div class="col-md-6">
+<div class="card p-4">
+<h3>Bus Tickets</h3>
+<p>Compare bus services and explore available routes across India.</p>
+<a href="https://www.redbus.in/" target="_blank" class="btn btn-travel">Visit redBus</a>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="card p-4">
+<h3>Train Tickets</h3>
+<p>Explore railway routes, schedules and ticket booking information.</p>
+<a href="https://www.irctc.co.in/" target="_blank" class="btn btn-travel">Visit IRCTC</a>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="card p-4">
+<h3>Flight Tickets</h3>
+<p>Compare flight options and explore air travel services.</p>
+<a href="https://www.makemytrip.com/" target="_blank" class="btn btn-travel">Visit MakeMyTrip</a>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="card p-4">
+<h3>Hotels & Stays</h3>
+<p>Find accommodation options for your destination.</p>
+<a href="https://www.booking.com/" target="_blank" class="btn btn-travel">Visit Booking.com</a>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="card p-4">
+<h3>Travel Packages</h3>
+<p>Explore holiday packages and travel deals.</p>
+<a href="https://www.goibibo.com/" target="_blank" class="btn btn-travel">Visit Goibibo</a>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="card p-4">
+<h3>Explore India</h3>
+<p>Discover tourist attractions and travel information across India.</p>
+<a href="https://www.incredibleindia.gov.in/" target="_blank" class="btn btn-travel">Visit Incredible India</a>
+</div>
+</div>
+
+</div>
+
+<div class="alert alert-info mt-5">
+<strong>Travel Tip:</strong> Always check prices, availability and cancellation policies before making a reservation.
+</div>
+</div>
+</section>
+
+<!-- ABOUT SECTION -->
+
+<section id="about" style="background:#eaf5f1">
+<div class="container">
+<div class="bg-white p-4 p-md-5 rounded-4 shadow-sm">
+<h2 class="section-title">About Travel Explorer</h2>
+<p class="text-center fs-5">Explore. Discover. Experience.</p>
+
+<p>Travel Explorer is a travel discovery and route exploration website designed to help people discover popular destinations across India.</p>
+
+<p>Our platform introduces travellers to beautiful places, their famous attractions, local specialities and different ways to reach them.</p>
+
+<h3 class="mt-4" style="color:#168b83">Our Features</h3>
+<ul>
+<li>Explore popular Indian destinations.</li>
+<li>Discover famous tourist attractions.</li>
+<li>Learn about local food, culture and specialities.</li>
+<li>Explore road, rail and air travel options.</li>
+<li>Access external travel booking websites.</li>
+</ul>
+
+<div class="text-center mt-4">
+<a href="#home" class="btn btn-green">Back to Home</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer class="text-center py-4">
+<h4 class="fw-bold">Travel Explorer</h4>
+<p>Explore. Discover. Experience.</p>
+<p class="mb-0">© 2026 Travel Explorer | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
